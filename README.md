@@ -86,6 +86,8 @@ Standard dev.:  39.86
 Qn scale:       1.36
 ```
 
+The standard deviation uses the sample convention (`ddof=1`).
+
 The robust summaries remain close to the location and spread of the five values
 between 1 and 4. Qn is calibrated to estimate the normal standard deviation and
 includes a finite-sample correction by default.
