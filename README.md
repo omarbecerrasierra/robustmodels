@@ -13,7 +13,7 @@
 [User guide](https://omarbecerrasierra.github.io/robustmodels/)
 · [Method references](https://omarbecerrasierra.github.io/robustmodels/references.html)
 · [Source code](https://github.com/omarbecerrasierra/robustmodels)
-· [Report an issue](https://github.com/omarbecerrasierra/robustmodels/issues)
+· [Report an issue](https://github.com/omarbecerrasierra/robustmodels/issues/new)
 
 A few extreme observations can pull a mean away from the bulk of your data,
 inflate a standard deviation, or distort a covariance matrix. **robustmodels**
